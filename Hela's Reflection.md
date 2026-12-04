@@ -1,0 +1,11 @@
+## Hela's Individual Reflection
+
+Throughout the development of QueueTheEncore, we made several changes to our original specification. One of the biggest changes was how we implemented Fan Club Priority. We originally planned to use the `addFront()` method, but we realized that this would place newer fan club members ahead of older members, breaking FIFO. Instead, we used two separate deques to maintain the correct order within each group. We also kept our original constructors and methods through overloading so that our existing code and test cases would still work.
+
+After completing this project, I have a better understanding of what separation of concerns means. It is not just about dividing code into different classes, but also making sure each class has its own responsibility. Keeping the model and view separate allowed us to test the waitlist functionality without running the GUI. It also allowed us to make changes to the interface without having to rewrite the logic behind the waitlist.
+
+Adding our D4 feature showed us how flexible our original design was. We correctly predicted which four classes would need to change and were able to leave our `LinkedDeque` class untouched. If I were to redesign our project, I would add a dedicated message area to the view instead of relying on pop-up messages from the controller. This would make implementing future features, such as automatic notifications, much easier.
+
+There were also times when MVC felt like extra work. Even a simple change, such as adding a fan club checkbox, required changes across the model, view, and controller. We handled this by communicating with each other and overloading methods to avoid breaking existing functionality.
+
+Throughout the three projects, our approach to GenAI became more focused. We moved from working through basic class structures and methods to considering how our classes communicate, identifying edge cases, and improving test coverage. For QueueTheEncore, we also became more selective about which suggestions we accepted. For example, we rejected the idea of multiple waiting rooms because it would add unnecessary complexity. Overall, this project taught me that GenAI is a useful resource, but it is still important to evaluate its suggestions and make our own design decisions.
